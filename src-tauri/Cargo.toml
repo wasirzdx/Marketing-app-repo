@@ -1,0 +1,23 @@
+[package]
+name = "rzdx-marketing-bee"
+version = "0.1.0"
+description = "RZDX MARKETING BEE — Luxury-tech marketing agency platform and desktop client"
+authors = ["RZDX MARKETING BEE"]
+edition = "2021"
+
+[lib]
+name = "rzdx_marketing_bee_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-fs = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+sha2 = "0.10"

@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capability permissions for RZDX MARKETING BEE desktop client",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "fs:default",
+    "fs:allow-app-data-read-recursive",
+    "fs:allow-app-data-write-recursive",
+    "fs:allow-document-write-recursive",
+    "dialog:default"
+  ]
+}

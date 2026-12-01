@@ -1,0 +1,6 @@
+{
+  "name": "RZDX MARKETING BEE",
+  "description": "High-converting luxury-tech marketing agency platform and desktop client experience engineered with React, TypeScript, and Tauri v2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
